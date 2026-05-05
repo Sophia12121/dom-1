@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for the heart and trash icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="cart-container">
+        <h1>Shopping Cart</h1>
+        
+        <div class="cart-items">
+            <!-- Item 1 -->
+            <div class="item" data-price="150">
+                <button class="btn-delete"><i class="fas fa-trash-alt"></i></button>
+                <img src="https://via.placeholder.com/100" alt="Product">
+                <div class="item-info">
+                    <h3>Premium Headphones</h3>
+                    <p class="unit-price">150 $</p>
+                </div>
+                <div class="quantity-controls">
+                    <button class="btn-minus">-</button>
+                    <span class="quantity">1</span>
+                    <button class="btn-plus">+</button>
+                </div>
+                <button class="btn-like"><i class="fas fa-heart"></i></button>
+            </div>
+
+            <!-- Item 2 -->
+            <div class="item" data-price="50">
+                <button class="btn-delete"><i class="fas fa-trash-alt"></i></button>
+                <img src="https://via.placeholder.com/100" alt="Product">
+                <div class="item-info">
+                    <h3>Wireless Mouse</h3>
+                    <p class="unit-price">50 $</p>
+                </div>
+                <div class="quantity-controls">
+                    <button class="btn-minus">-</button>
+                    <span class="quantity">1</span>
+                    <button class="btn-plus">+</button>
+                </div>
+                <button class="btn-like"><i class="fas fa-heart"></i></button>
+            </div>
+        </div>
+
+        <div class="total-section">
+            <h2>Total: <span id="total-price">200</span> $</h2>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
